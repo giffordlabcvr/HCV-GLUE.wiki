@@ -9,15 +9,15 @@
 ### Key Features
 
 
-- **Comprehensive Database**: HCV-GLUE integrates HCV genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardised metadata for all HCV serotypes and genotypes, as well as all major and minor lineages defined **[here](https://dengue-lineages.org)**. 
+- **Comprehensive Database**: HCV-GLUE integrates HCV genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardised metadata for all HCV subtypes and genotypes. 
 
-- **GLUE Framework Integration**: Built on the GLUE software framework, HCV-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of dengue virus.
+- **GLUE Framework Integration**: Built on the GLUE software framework, HCV-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of HCV.
 
 - **Phylogenetic Structure**: Sequence data in HCV-GLUE is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships easily.
 
 - **Rich Annotations**: Annotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
 
-- **Automated Genotyping**: HCV-GLUE can perform automated genotyping of HCV sequences (including subgenomic sequences) following [recently proposed lineage nomenclature](https://dengue-lineages.org), via GLUE's [maximum likelihood clade assignment (MLCA) algorithm](https://doi.org/10.1186/s12859-018-2459-9).
+- **Automated Genotyping**: HCV-GLUE can perform automated genotyping of HCV sequences (including subgenomic sequences).
 
 - **Exploratory and operational**: The GLUE framework allows sequence-based resources to be used for exploratory work in a research setting, as well as more operational processes performed in a public health setting.
 
