@@ -1,6 +1,3 @@
-Background
-==========
-
 ### Contents
 
 -   [Overview](#Overview)
