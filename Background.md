@@ -6,7 +6,7 @@ Background
 -   [Overview](#Overview)
 -   [Development of HCV-GLUE](#development-of-hcv-glue)
 -   [HCV-GLUE Functionality](#hcv-glue-functionality)
--   [Extension Layers](#extension-layers)
+-   [Legacy and Future](#legacy-and-future)
 
 ### Overview
 
