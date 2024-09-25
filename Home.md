@@ -1,6 +1,6 @@
 ###  Welcome to the **HCV-GLUE** User Guide!
 
-**HCV-GLUE** is an open resource supporting comparative genomic analysis of dengue virus (HCV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
+**HCV-GLUE** is an open resource supporting comparative genomic analysis of hepatitis C virus (HCV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
 
 
 **GLUE** is an open, integrated software toolkit designed for storing and interpreting sequence data. It supports the creation of bespoke **projects** that incorporate essential data items for comparative genomic analysis, such as sequences, multiple sequence alignments, genome feature annotations, and other associated data. Projects are loaded into the GLUE "engine," forming a **relational database** that [represents the semantic relationships between data items](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Core-Schema). This foundation supports systematic comparative analyses and the development of sequence-based resources.
