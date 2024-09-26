@@ -10,3 +10,12 @@
 1. **[Project Data Model](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Core-Schema)**
 2. **[Interacting with Projects](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Navigating-and-Querying)**
 3. **[Alignment Tree Concept](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree)**
+
+## Base Project
+
+1. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
+2. **[[Genome Features]]**
+3. **[[Sequence Data]]**
+4. **[Alignment Tree](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree-in-Dengue-GLUE)**
+5. **[[Phylogenetic Trees]]**
+6. **[[Genotyping Tools]]**
