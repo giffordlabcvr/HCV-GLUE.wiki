@@ -35,4 +35,4 @@ HCV-GLUE showcases several key functionalities of the GLUE framework, including:
 
 ### Legacy and Future
 
-While **HCV-GLUE** is no longer a focus of the CVR, it remains an active web resource for HCV genomics research. The GLUE framework's **Dockerisation** has ensured the long-term stability and usability of the platform, making it possible for standalone users to continue utilizing HCV-GLUE in their research. Despite its low visibility, HCV-GLUE remains one of the world's most comprehensive resources for HCV genomics, offering tools that are unmatched in their standardization and flexibility.
+**HCV-GLUE** remains an active web resource for HCV genomics research. The GLUE framework's **Dockerisation** has ensured the long-term stability and usability of the platform, making it possible for standalone users to continue utilizing HCV-GLUE in their research. Despite its low visibility, HCV-GLUE remains one of the world's most comprehensive resources for HCV genomics, offering tools that are unmatched in their standardization and flexibility.
