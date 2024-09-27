@@ -48,4 +48,4 @@ In this example, the sequence `EF407428` is assigned to genotype `AL_1` and subt
 
 ### Benefits of Using MLCA for HCV Genotyping
 
-The integration of MLCA within HCV-GLUE offers a powerful and efficient tool for HCV genotyping. By leveraging the EPA feature of RAxML and the structured approach of MLCA, the method provides a high level of accuracy and computational efficiency, making it ideal for large-scale sequence analysis in both research and clinical settings.
+The integration of MLCA within HCV-GLUE offers a powerful and efficient tool for HCV genotyping. By leveraging the EPA feature of RAxML and the structured approach of MLCA, the method provides a high level of accuracy and computational efficiency, making it well-suited for large-scale sequence analysis in both research and clinical settings.
