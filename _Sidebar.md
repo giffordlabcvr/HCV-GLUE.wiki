@@ -13,12 +13,13 @@
 
 ## Base Project
 
-1. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
-2. **[[Genome Features]]**
-3. **[[Sequence Data]]**
-4. **[Alignment Tree](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree-in-Dengue-GLUE)**
-5. **[[Phylogenetic Trees]]**
-6. **[[Genotyping Tools]]**
+1. **[[Overview]]**
+2. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
+3. **[[Genome Features]]**
+4. **[[Sequence Data]]**
+5. **[Alignment Tree](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree-in-Dengue-GLUE)**
+6. **[[Phylogenetic Trees]]**
+7. **[[Genotyping Tools]]**
 
 ## NCBI Extension Project
 
