@@ -16,7 +16,7 @@ The HCV-GLUE project can be deployed as a web application. A [web instance of HC
 
 3.  **Drug Resistance Analysis**:
 
-    -   **Database of DAA-Resistant Polymorphisms**: Developed in collaboration with the Virus Reference Department at Public Health England, HCV-GLUE includes a specialized database of polymorphisms associated with resistance to direct-acting antiviral drugs (DAAs). This database is crucial for studying and understanding resistance patterns in HCV.
+    -   **Database of DAA-Resistant Polymorphisms**: Developed in collaboration with the Virus Reference Department at Public Health England, HCV-GLUE includes a [specialized database](http://hcv-glue.cvr.gla.ac.uk/#/project/rap) of polymorphisms associated with resistance to direct-acting antiviral drugs (DAAs). This database is crucial for studying and understanding resistance patterns in HCV.
     -   **Interactive Resistance Analysis Tool**: The web interface offers an analysis tool that enables users to submit FASTA sequences for genotyping, drug resistance analysis, and visualization. The tool applies standardized numbering schemes to identify resistance-associated mutations, helping researchers and clinicians make informed decisions about treatment strategies.
 
 4.  **Feature Definitions and Sequence Analysis**:
