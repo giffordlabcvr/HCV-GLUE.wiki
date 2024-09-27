@@ -17,7 +17,7 @@
 2. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
-5. **[Alignment Tree](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree-in-Dengue-GLUE)**
+5. **[Alignment Tree](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree)**
 6. **[[Phylogenetic Trees]]**
 7. **[[Genotyping Tools]]**
 8. **[[Deep Sequencing Data Analysis]]**
