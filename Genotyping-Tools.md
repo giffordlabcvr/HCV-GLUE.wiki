@@ -1,6 +1,8 @@
 ### Introduction to Maximum Likelihood Clade Assignment (MLCA)
 
-HCV-GLUE employs a robust genotyping method called Maximum Likelihood Clade Assignment (MLCA) to assign hepatitis C virus (HCV) sequences to specific genotypes and subtypes.
+HCV-GLUE employs a robust genotyping method called **Maximum Likelihood Clade Assignment (MLCA)** to assign HCV sequences to genotypes and subtypes.
+
+MLCA is based on the Evolutionary Placement Algorithm (EPA), a feature of the highly optimized RAxML software. RAxML typically generates complete phylogenetic trees from multiple sequence alignments, but EPA allows for efficient clade assignment by placing new sequences onto an existing reference tree without recalculating the entire phylogeny. This efficiency makes EPA well-suited for virus sequence clade assignment, forming the foundation of the MLCA method integrated into GLUE.
 
 ### Example Usage in HCV-GLUE
 
@@ -23,10 +25,6 @@ This command processes the sequences in the specified FASTA file and outputs the
 ```
 
 In this example, the sequence `EF407428` is assigned to genotype `AL_1` and subtype `AL_1a`, while sequence `KT735183` is assigned to genotype `AL_3` and subtype `AL_3a`.
-
-### Core Algorithmic Method
-
-MLCA is based on the Evolutionary Placement Algorithm (EPA), a feature of the highly optimized RAxML software. RAxML typically generates complete phylogenetic trees from multiple sequence alignments, but EPA allows for efficient clade assignment by placing new sequences onto an existing reference tree without recalculating the entire phylogeny. This efficiency makes EPA well-suited for virus sequence clade assignment, forming the foundation of the MLCA method integrated into GLUE.
 
 ### The MLCA Algorithm
 
