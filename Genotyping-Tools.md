@@ -1,6 +1,6 @@
 ### Introduction to Maximum Likelihood Clade Assignment (MLCA)
 
-HCV-GLUE employs a robust genotyping method called Maximum Likelihood Clade Assignment (MLCA), designed to assign hepatitis C virus (HCV) sequences to specific clades with high accuracy. This approach is crucial for both research and clinical applications, ensuring precise determination of HCV genotypes and subtypes.
+HCV-GLUE employs a robust genotyping method called Maximum Likelihood Clade Assignment (MLCA) to assign hepatitis C virus (HCV) sequences to specific genotypes and subtypes.
 
 ### Example Usage in HCV-GLUE
 
