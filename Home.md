@@ -22,9 +22,9 @@
 - **Exploratory and operational**: The GLUE framework allows sequence-based resources to be used for exploratory work in a research setting, as well as more operational processes performed in a public health setting.
 
 - **Extensible** This HCV-GLUE base project can be extended with additional layers, openly available via GitHub. These include:
-  - **[NCBI-HCV-GLUE](https://github.com/giffordlabcvr/NCBI-HCV-GLUE)**: which extends HCV-GLUE through the incorporation of all HCV sequence data published in NCBI GenBank.
-  - **[PHE-HCV-DRUG-RESISTANCE](https://github.com/giffordlabcvr/PHE-HCV-DRUG-RESISTANCE)**:, a drug resistance-focused extension incorporating an analysis tool that provides genotypic assessment of drug resistance/susceptibility.
-  - **[HCV-NABS](https://github.com/giffordlabcvr/HCV-NABS)**: an extension for analysing neutralising antibody binding sites in HCV.
+  - **[NCBI-HCV-GLUE](https://github.com/giffordlabcvr/NCBI-HCV-GLUE)** - incorporates  all HCV sequence data published in NCBI GenBank.
+  - **[PHE-HCV-DRUG-RESISTANCE](https://github.com/giffordlabcvr/PHE-HCV-DRUG-RESISTANCE)** - incorporates an analysis tool that provides genotypic assessment of drug resistance/susceptibility.
+  - **[HCV-NABS](https://github.com/giffordlabcvr/HCV-NABS)** - an extension for analysing neutralising antibody binding sites in HCV.
 
 
 ### Getting Started
