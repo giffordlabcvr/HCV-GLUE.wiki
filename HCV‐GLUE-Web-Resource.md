@@ -36,17 +36,3 @@ HCV-GLUE exemplifies how GLUE can serve as a robust back end for web application
 -   **Daily Data Updates**: The ability to integrate daily updates ensures that the HCV-GLUE resource remains current, providing the most up-to-date sequence information and analysis tools to users.
 
 -   **Comprehensive Access**: The entire HCV-GLUE dataset and its analysis functions are downloadable, enabling users to run private instances on local machines if desired. This flexibility supports diverse research needs, from web-based applications to private, offline analysis environments.
-
-Application in Research
------------------------
-
-HCV-GLUE has been instrumental in various research efforts, including:
-
--   **Characterizing Public Sequence Data for Drug Targets**: Researchers have used HCV-GLUE to analyze the genetic diversity of drug target genes, leading to better understanding and treatment of HCV.
-
--   **Predicting Vaccine Efficacy**: The resource has also been utilized to predict the effectiveness of broadly neutralizing antibodies, contributing to vaccine development strategies.
-
-Conclusion
-----------
-
-The web implementation of HCV-GLUE demonstrates the potential of GLUE-based resources in providing accessible, comprehensive, and flexible genomic analysis tools through a web interface. By integrating extensive data management capabilities with user-friendly online tools, HCV-GLUE empowers both researchers and clinicians to explore HCV sequence data and resistance patterns effectively.
