@@ -28,5 +28,5 @@
 
 ## Web Implementation
 
-1. **[HCV-GLUE at UoG CVR](http://hcv-glue.cvr.gla.ac.uk/)**
+1. **[About the Web Version](http://hcv-glue.cvr.gla.ac.uk/)**
 
