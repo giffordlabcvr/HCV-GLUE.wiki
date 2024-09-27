@@ -29,4 +29,4 @@
 ## Web Implementation
 
 1. **[About the Web Version](http://hcv-glue.cvr.gla.ac.uk/)**
-
+2. **[Browsing Data](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Browsing-Data)**
