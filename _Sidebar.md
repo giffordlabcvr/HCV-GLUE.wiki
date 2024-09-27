@@ -31,4 +31,3 @@
 ## Web Implementation
 
 1. **[About the Web Version](https://github.com/giffordlabcvr/HCV-GLUE/wiki/HCV%E2%80%90GLUE-Web-Resource)**
-2. **[Browsing Data](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Browsing-Data)**
