@@ -22,12 +22,6 @@
 7. **[[Genotyping Tools]]**
 8. **[[Deep Sequencing Data Analysis]]**
 
-## NCBI Extension Project
-
-1. **[[Overview]]**
-2. **[[NCBI-Sequence Data]]**
-
-
 ## Web Implementation
 
 1. **[About the Web Version](https://github.com/giffordlabcvr/HCV-GLUE/wiki/HCV%E2%80%90GLUE-Web-Resource)**
