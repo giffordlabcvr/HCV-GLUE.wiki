@@ -7,7 +7,7 @@
 
 ### Overview
 
-**HCV-GLUE** is a specialized project built using the **GLUE** software framework to facilitate genomic research on Hepatitis C Virus (HCV). It was developed to meet the demands of **comparative genomics** in HCV research and provides standardized tools for **genotyping, analyzing genomic variation**, and **investigating drug resistance**. With the global burden of HCV infection and the pressing need for effective treatments, HCV-GLUE enables researchers to leverage high-quality genomic data to address critical questions in HCV biology and epidemiology.
+**HCV-GLUE** is a specialized project built using the **GLUE** software framework to facilitate genomic research on Hepatitis C Virus (HCV). It was developed to meet the demands of **comparative genomics** in HCV research and provides standardized tools for **genotyping, analyzing genomic variation**, and **investigating drug resistance**. HCV-GLUE enables researchers to leverage high-quality genomic data to address critical questions in HCV biology and epidemiology.
 
 ### Development of HCV-GLUE
 
