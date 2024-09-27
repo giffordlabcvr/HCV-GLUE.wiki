@@ -24,3 +24,9 @@
 
 1. **[[Install Options]]**
 2. **[[NCBI-Sequence Data]]**
+
+
+## Web Implementation
+
+1. **[HCV-GLUE at UoG CVR](http://hcv-glue.cvr.gla.ac.uk/)**
+
