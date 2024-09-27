@@ -8,7 +8,7 @@
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Core-Schema)**
-2. **[Interacting with Projects](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Navigating-and-Querying)**
+2. **[[Interacting with Projects]]**
 3. **[Alignment Tree Concept](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree)**
 
 ## Base Project
