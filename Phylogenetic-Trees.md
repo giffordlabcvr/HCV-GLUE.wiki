@@ -1,3 +1,3 @@
-A reference phylogeny was reconstructed to represent the evolutionary relationships between reference sequences.
+A phylogeny was reconstructed to represent the evolutionary relationships between reference sequences. The phylogeny was reconstructed using RAXML, via GLUE's **[raxmlPhylogenyGenerator module](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/raxmlPhylogenyGenerator)**. 
 
 Phylogenies are [here](https://github.com/giffordlabcvr/HCV-GLUE/tree/master/trees), a pdf version of the tree can be obtained/viewed [here](https://github.com/giffordlabcvr/HCV-GLUE/tree/master/trees/referencePhylogenyRerooted.tree.pdf).
