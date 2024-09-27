@@ -1,6 +1,3 @@
-HCV-GLUE Web Implementation
-===========================
-
 Overview
 --------
 
