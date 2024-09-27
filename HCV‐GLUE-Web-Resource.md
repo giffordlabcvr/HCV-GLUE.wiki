@@ -4,7 +4,6 @@ GLUE can be deployed within a standard web server, exposing its functionality vi
 
 The **HCV-GLUE** project incorporates a web UI and can be deployed as a web application. A [web instance of HCV-GLUE](<http://hcv.glue.cvr.ac.uk>) is hosted by the University of Glasgow.
 
-
 ## Key Features of the Web Resource
 
 1.  **Database of HCV Sequences and Metadata**:
@@ -36,3 +35,7 @@ HCV-GLUE exemplifies how GLUE can serve as a robust back end for web application
 -   **Daily Data Updates**: The ability to integrate daily updates ensures that the HCV-GLUE resource remains current, providing the most up-to-date sequence information and analysis tools to users.
 
 -   **Comprehensive Access**: The entire HCV-GLUE dataset and its analysis functions are downloadable, enabling users to run private instances on local machines if desired. This flexibility supports diverse research needs, from web-based applications to private, offline analysis environments.
+
+## Summary
+
+The web implementation of HCV-GLUE demonstrates the potential of GLUE-based resources in providing accessible, comprehensive, and flexible genomic analysis tools through a web interface. By integrating extensive data management capabilities with user-friendly online tools, HCV-GLUE empowers both researchers and clinicians to explore HCV sequence data and resistance patterns. Additionally, the ability to deploy GLUE within a standard web server and expose its functionality via web service protocols illustrates the versatility of GLUE resources for supporting both public-facing and internal computational infrastructure.
