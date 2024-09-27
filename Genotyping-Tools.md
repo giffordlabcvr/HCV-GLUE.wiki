@@ -28,7 +28,24 @@ The MLCA algorithm operates in three stages: alignment, placement, and neighbor-
 
 The genotyping process in HCV-GLUE can be executed through the command-line interface. Below is an example of using the MLCA genotyping module within HCV-GLUE:
 
-**Mode Path:** `/project/hcv`
+```
+Mode path: /project/hcv
+GLUE> module maxLikelihoodGenotyper genotype file -f WebContent/exampleSequences/exampleSequences.fasta
+```
 
+This command processes the sequences in the specified FASTA file and outputs the assigned genotype and subtype clades for each sequence:
 
+```
++===========+====================+===================+
+| queryName | genotypeFinalClade | subtypeFinalClade |
++===========+====================+===================+
+| EF407428  | AL_1               | AL_1a             |
+| KT735183  | AL_3               | AL_3a             |
++===========+====================+===================+
+```
 
+In this example, the sequence `EF407428` is assigned to genotype `AL_1` and subtype `AL_1a`, while sequence `KT735183` is assigned to genotype `AL_3` and subtype `AL_3a`.
+
+### Benefits of Using MLCA for HCV Genotyping
+
+The integration of MLCA within HCV-GLUE offers a powerful and efficient tool for HCV genotyping. By leveraging the EPA feature of RAxML and the structured approach of MLCA, the method provides a high level of accuracy and computational efficiency, making it ideal for large-scale sequence analysis in both research and clinical settings.
