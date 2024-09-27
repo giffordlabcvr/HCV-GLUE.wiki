@@ -9,7 +9,7 @@
 ### Key Features
 
 
-- **Comprehensive Database**: HCV-GLUE integrates HCV genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardised metadata for all HCV subtypes and genotypes. 
+- **Comprehensive Database**: HCV-GLUE integrates genome feature definitions, reference genome sequences, multiple sequence alignments, and standardised metadata for all HCV subtypes and genotypes. 
 
 - **GLUE Framework Integration**: Built on the GLUE software framework, HCV-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of HCV.
 
