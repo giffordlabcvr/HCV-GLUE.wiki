@@ -4,7 +4,7 @@ HCV-GLUE Web Implementation
 Overview
 --------
 
-HCV-GLUE (<http://hcv.glue.cvr.ac.uk>) is a comprehensive virus sequence data resource tailored for hepatitis C virus (HCV). It serves both clinical and research purposes and showcases the capabilities of GLUE (Genomic Laboratory Unified Environment) as a back end for web applications that utilize genomic data. This case study illustrates how resources developed using GLUE can be seamlessly integrated into web-based tools, providing users with access to powerful sequence analysis capabilities directly from their browsers.
+HCV-GLUE (<http://hcv.glue.cvr.ac.uk>) is a comprehensive virus sequence data resource tailored for hepatitis C virus (HCV). It serves both clinical and research purposes and showcases the capabilities of GLUE as a back end for web applications that utilize genomic data. This case study illustrates how resources developed using GLUE can be seamlessly integrated into web-based tools, providing users with access to powerful sequence analysis capabilities directly from their browsers.
 
 Key Features of the HCV-GLUE Web Resource
 -----------------------------------------
