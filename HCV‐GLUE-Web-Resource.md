@@ -1,8 +1,10 @@
 ## Overview
 
-The HCV-GLUE project can be deployed as a web application. A [web instance of HCV-GLUE](<http://hcv.glue.cvr.ac.uk>) is currently hosted by the University of Glasgow.
+GLUE can be deployed within a standard web server, exposing its functionality via standard web service protocols for machine-to-machine interaction. By incorporating a web user interface (UI), GLUE projects can power dynamic web interfaces, where users can perform analyses, download data, and visualize results.
 
-## Key Features of the HCV-GLUE Web Resource
+The **HCV-GLUE** project incorporates a web UI and can be deployed as a web application. A [web instance of HCV-GLUE](<http://hcv.glue.cvr.ac.uk>) is hosted by the University of Glasgow.
+
+## Key Features of the Web Resource
 
 1.  **Database of HCV Sequences and Metadata**:
 
