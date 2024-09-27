@@ -6,7 +6,7 @@ The HCV-GLUE project can be deployed as a web application. A [web instance of HC
 
 1.  **Database of HCV Sequences and Metadata**:
 
-    -   **Comprehensive and Up-to-Date**: HCV-GLUE maintains a daily updated database of HCV sequences and associated metadata sourced from NCBI, organized into clades by genotypes and subtypes. This data organization enables users to easily access and analyze the vast public sequence data.
+    -   **Comprehensive and Up-to-Date**: HCV-GLUE maintains a **daily updated** database of HCV sequences and associated metadata sourced from NCBI, organized into clades by genotypes and subtypes. This data organization enables users to easily access and analyze the vast public sequence data.
     -   **Clade Assignments**: The website provides an interface to HCV-GLUE's [likelihood-based genotyping tools](http://hcv-glue.cvr.gla.ac.uk/#/hcvFastaAnalysis). Users can submit sequences and visualise genotyping results in phylogenetic context.
 
 2.  **Pre-Built Multiple-Sequence Alignments**:
