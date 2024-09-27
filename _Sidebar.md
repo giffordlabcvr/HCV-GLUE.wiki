@@ -23,7 +23,7 @@
 
 ## NCBI Extension Project
 
-1. **[[Install Options]]**
+1. **[[Overview]]**
 2. **[[NCBI-Sequence Data]]**
 
 
