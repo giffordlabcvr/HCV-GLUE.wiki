@@ -1,10 +1,8 @@
-Overview
---------
+## Overview
 
 HCV-GLUE (<http://hcv.glue.cvr.ac.uk>) is a comprehensive virus sequence data resource tailored for hepatitis C virus (HCV). It serves both clinical and research purposes and showcases the capabilities of GLUE as a back end for web applications that utilize genomic data. This case study illustrates how resources developed using GLUE can be seamlessly integrated into web-based tools, providing users with access to powerful sequence analysis capabilities directly from their browsers.
 
-Key Features of the HCV-GLUE Web Resource
------------------------------------------
+## Key Features of the HCV-GLUE Web Resource
 
 1.  **Database of HCV Sequences and Metadata**:
 
@@ -23,8 +21,7 @@ Key Features of the HCV-GLUE Web Resource
     -   **Standardized Feature Definitions**: In HCV-GLUE, the 5' and 3' untranslated regions (UTRs), the open reading frame (ORF) encoding the precursor polyprotein, and the ten mature viral proteins derived from it are defined as GLUE Features. These definitions align with the standardized numbering scheme proposed by Kuiken et al., allowing for precise and consistent analysis across studies.
     -   **Amino Acid Residue Analysis**: HCV-GLUE provides commands for analyzing amino acid residues within sequences, enabling detailed studies of sequence variation and its implications for viral function, immune evasion, and drug resistance.
 
-Advantages of GLUE as a Web Resource Back End
----------------------------------------------
+## Advantages of GLUE as a Web Resource Back End
 
 HCV-GLUE exemplifies how GLUE can serve as a robust back end for web applications focused on genomic data:
 
