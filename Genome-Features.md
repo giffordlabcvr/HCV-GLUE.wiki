@@ -1,0 +1,1 @@
+A standard set of HCV genome features is defined in [this project build file](https://github.com/giffordlabcvr/HCV-GLUE/blob/master/glue/hcvFeatures.glue).
