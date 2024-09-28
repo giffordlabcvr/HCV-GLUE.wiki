@@ -16,7 +16,6 @@ In this tutorial we will use the [example GLUE project](http://glue-tools.cvr.gl
 7.  Example commands: Exporting alignments
 8.  Mode wrapping
 9.  Console options
-10. Next steps
 
 ### Mode navigation
 
@@ -520,6 +519,3 @@ console set log-level FINEST
 console add option-line load-save-path
 console set table-result-float-precision 2
 
-### Next steps
-
-You can now follow the step-by-step guide to [building your own GLUE project](http://glue-tools.cvr.gla.ac.uk/#buildYourOwnProject).
