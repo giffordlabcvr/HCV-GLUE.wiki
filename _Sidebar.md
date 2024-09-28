@@ -9,7 +9,8 @@
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Core-Schema)**
 2. **[[Interacting with Projects]]**
-3. **[Alignment Tree Concept](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree)**
+3. **[[Schema Extensions]]**
+4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree)**
 
 ## Base Project
 
