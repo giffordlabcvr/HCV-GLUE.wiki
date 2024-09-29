@@ -5,13 +5,14 @@ The **GLUE scripting layer** adds another way to use GLUE functionality. It allo
 -   To execute a step in your project build. Using the scripting layer here means the build can use more complex, dynamic logic.
 -   To perform some analysis of project data. The scripting layer may access any part of the GLUE project, using any GLUE command, so it can be used to execute code associated with a research question.
 
-The key aspects of the scripting layer are covered below
+**The key aspects of the scripting layer are covered below**
 
-1.  JavaScript background
-2.  Your first JavaScript program: logging to the console
-3.  Invoking GLUE commands from JavaScript
-4.  Using underscore.js
-5.  Encapsulating JavaScript programs as modules
+- **[JavaScript background](#javascript-background)**
+- **[Your first JavaScript program: logging to the console](#your-first-javascript-program-logging-to-the-console)**
+- **[Invoking GLUE commands from JavaScript](#invoking-glue-commands-from-javascript)**
+- **[Using underscore.js](#using-underscorejs)**
+- **[Encapsulating JavaScript programs as modules](#encapsulating-javascript-programs-as-modules)**
+
 
 ### JavaScript background
 
