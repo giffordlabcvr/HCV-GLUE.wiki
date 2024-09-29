@@ -11,6 +11,7 @@
 2. **[[Interacting with Projects]]**
 3. **[[Schema Extensions]]**
 4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree)**
+5. **[[Scripting Layer]]**
 
 ## Base Project
 
