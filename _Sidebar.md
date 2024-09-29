@@ -13,7 +13,7 @@
 4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree)**
 5. **[[Scripting Layer]]**
 
-## Base Project
+## Core Project
 
 1. **[[Overview]]**
 2. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
