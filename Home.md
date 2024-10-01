@@ -19,7 +19,7 @@
 
 - **Automated Genotyping**: HCV-GLUE can perform automated genotyping of HCV sequences (including subgenomic sequences).
 
-- **Exploratory and operational**: The GLUE framework allows sequence-based resources to be used for exploratory work in a research setting, as well as more operational processes performed in a public health setting.
+- **Exploratory and Operational**: The GLUE framework allows sequence-based resources to be used for exploratory work in a research setting, as well as more operational processes performed in a public health setting.
 
 - **Extensible** This HCV-GLUE base project can be extended with additional layers, openly available via GitHub. These include:
   - **[NCBI-HCV-GLUE](https://github.com/giffordlabcvr/NCBI-HCV-GLUE)** - incorporates  all HCV sequence data published in NCBI GenBank.
