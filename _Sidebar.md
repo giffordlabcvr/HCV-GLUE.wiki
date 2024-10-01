@@ -14,7 +14,7 @@
 5. **[[Variations]]**
 6. **[[Scripting Layer]]**
 
-## Core Project
+## HCV Core Project
 
 1. **[[Overview]]**
 2. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
