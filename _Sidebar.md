@@ -19,10 +19,9 @@
 2. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
-5. **[[Alignments]]**
-6. **[[Phylogenetic Trees]]**
-7. **[[Genotyping Tools]]**
-8. **[[Deep Sequencing Data Analysis]]**
+5. **[[Phylogenetic Trees]]**
+6. **[[Genotyping Tools]]**
+7. **[[Deep Sequencing Data Analysis]]**
 
 ## Web Implementation
 
