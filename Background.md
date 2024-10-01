@@ -11,7 +11,7 @@
 
 ### Development of HCV-GLUE
 
-HCV-GLUE was initiated at the **University of Glasgow Centre for Virus Research (CVR)** between 2015 and 2020 in response to an internal need for computational resources to support HCV research. At that time, multiple research groups within the CVR were investigating HCV genomics, pathogenesis, and response to antiviral therapies. During this period, GLUE was still in its **development phase**. HCV was  chosen as one of the first test cases for applying GLUE in a real-world scientific context.
+HCV-GLUE was initiated at the **University of Glasgow Centre for Virus Research (CVR)** between 2015 and 2020 in response to an internal need for computational resources to support HCV research. At that time, GLUE was still in its **development phase**, and multiple research groups within the CVR were investigating HCV genomics. HCV was therefore chosen as one of the first test cases for applying GLUE in a real-world scientific context.
 
 The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has since slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
 
