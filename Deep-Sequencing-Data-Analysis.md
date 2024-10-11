@@ -1,4 +1,4 @@
-### Example use: Basic analysis of deep sequencing data
+## Example use: Basic analysis of deep sequencing data
 
 Offline HCV-GLUE can be used for minority variant analysis of deep sequencing data in the form of SAM/BAM files We presume here that a suitable sequence assembly method has been used to generate the SAM/BAM file from the raw sequencing data.
 
@@ -55,3 +55,5 @@ GLUE> module phdrReportingController invoke-function reportBamAsHtml ngsData.bam
 ```
 
 HCV-GLUE can also generate files containing genotyping and drug resistance reporting data in a machine-readable format (XML or JSON). These could be used e.g. for integration into a bioinformatics pipeline. Contact the team if this is of interest.
+
+* * * * *
