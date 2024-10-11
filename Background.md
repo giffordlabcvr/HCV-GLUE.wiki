@@ -1,21 +1,21 @@
-### Contents
+## Contents
 
 -   [Overview](#Overview)
 -   [Development of HCV-GLUE](#development-of-hcv-glue)
 -   [HCV-GLUE Functionality](#hcv-glue-functionality)
 -   [Legacy and Future](#legacy-and-future)
 
-### Overview
+## Overview
 
 **HCV-GLUE** is a specialized project built using the **GLUE** software framework to facilitate genomic research on Hepatitis C Virus (HCV). It was developed to meet the demands of **comparative genomics** in HCV research and provides standardized tools for **genotyping, analyzing genomic variation**, and **investigating drug resistance**. HCV-GLUE enables researchers to leverage high-quality genomic data to address critical questions in HCV biology and epidemiology.
 
-### Development of HCV-GLUE
+## Development of HCV-GLUE
 
 HCV-GLUE was developed at the **University of Glasgow Centre for Virus Research (CVR)** from 2015-2020. At that time, GLUE was still in its **development phase**. Since multiple research groups within the CVR were investigating HCV genomics, HCV was chosen as one of the first test cases for applying GLUE in a real-world scientific context.
 
 The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has since slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
 
-### HCV-GLUE Functionality
+## HCV-GLUE Functionality
 
 HCV-GLUE showcases several key functionalities of the GLUE framework, including:
 
@@ -31,6 +31,8 @@ HCV-GLUE showcases several key functionalities of the GLUE framework, including:
 
 -   **Antigenic Properties of HCV**: The platform allows the study of antigenic variation in HCV, aiding efforts to develop vaccines or immune-based therapies by identifying key regions of the virus that are targeted by the immune system. See the **[HCV-NABS](https://github.com/giffordlabcvr/HCV-NABS)** extension project.
 
-### Legacy and Future
+## Legacy and Future
 
 **HCV-GLUE** remains an active web resource for HCV genomics research. The GLUE framework's **Dockerisation** has ensured the long-term stability and usability of the platform, making it possible for standalone users to continue utilizing HCV-GLUE in their research. Despite its low visibility, HCV-GLUE remains one of the world's most comprehensive resources for HCV genomics, offering tools that are unmatched in their standardization and flexibility.
+
+* * * * *
