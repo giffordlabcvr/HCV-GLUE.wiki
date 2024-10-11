@@ -1,10 +1,10 @@
-### Introduction to Maximum Likelihood Clade Assignment (MLCA)
+## Introduction to Maximum Likelihood Clade Assignment (MLCA)
 
 HCV-GLUE employs a robust genotyping method called **Maximum Likelihood Clade Assignment (MLCA)** to assign HCV sequences to genotypes and subtypes.
 
 MLCA is based on the Evolutionary Placement Algorithm (EPA), a feature of the highly optimized RAxML software. RAxML typically generates complete phylogenetic trees from multiple sequence alignments, but EPA allows for efficient clade assignment by placing new sequences onto an existing reference tree without recalculating the entire phylogeny. This efficiency makes EPA well-suited for virus sequence clade assignment, forming the foundation of the MLCA method integrated into GLUE.
 
-### Example Usage in HCV-GLUE
+## Example Usage in HCV-GLUE
 
 The genotyping process in HCV-GLUE can be executed through the command-line interface. Below is an example of using the MLCA genotyping module within HCV-GLUE:
 
@@ -26,7 +26,7 @@ This command processes the sequences in the specified FASTA file and outputs the
 
 In this example, the sequence `EF407428` is assigned to genotype `AL_1` and subtype `AL_1a`, while sequence `KT735183` is assigned to genotype `AL_3` and subtype `AL_3a`.
 
-### The MLCA Algorithm
+## The MLCA Algorithm
 
 The MLCA algorithm operates in three stages: alignment, placement, and neighbor-weighting. Each stage plays a crucial role in accurately assigning query sequences to predefined clades.
 
@@ -41,6 +41,8 @@ The MLCA algorithm operates in three stages: alignment, placement, and neighbor-
 
     This neighbor-weighting mechanism relies on the evolutionary distances in the phylogenetic tree, where shorter branch lengths indicate closer genetic relationships. By focusing on nearby reference sequences, the algorithm effectively assigns query sequences to the most appropriate clades based on genetic similarity.
 
-### Benefits of Using MLCA for HCV Genotyping
+## Benefits of Using MLCA for HCV Genotyping
 
 The integration of MLCA within HCV-GLUE offers a powerful and efficient tool for HCV genotyping. By leveraging the EPA feature of RAxML and the structured approach of MLCA, the method provides a high level of accuracy and computational efficiency, making it well-suited for large-scale sequence analysis in both research and clinical settings.
+
+* * * * *
