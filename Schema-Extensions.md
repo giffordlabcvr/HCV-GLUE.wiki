@@ -20,9 +20,7 @@ The HCV-GLUE project illustrates the use of schema extensions. In this project, 
 -   **Area codes**: Codes assigned to regions or areas that may encompass multiple countries.
 -   **Regional groupings**: Codes for groups of countries based on geographical, economic, or other criteria.
 
-For example, the United States has an M49 code of 840, and the European Union has a code of 155. These codes facilitate the organization and comparison of statistical data across different countries and regions.
-
-Incorporating the M49 standard into GLUE projects allows for standardised analyses of virus sequence variation by global region of isolation.
+For example, the United States has an M49 code of 840, and the European Union has a code of 155. These codes facilitate the organization and comparison of statistical data across different countries and regions. Incorporating the M49 standard into GLUE projects allows for standardised analyses of virus sequence variation by global region of isolation.
 
 The Entity-Relationship diagram below demonstrates the schema extension used in HCV-GLUE.
 
