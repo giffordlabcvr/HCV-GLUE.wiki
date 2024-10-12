@@ -14,11 +14,7 @@ Schema extensions in GLUE can be applied to model various types of data, includi
 
 ### Example: HCV-GLUE m49 Schema Extension
 
-The HCV-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **[M49 standard](https://unstats.un.org/unsd/methodology/m49/)**. This standard is maintained by the United Nations Statistics Division (UNSD) and provides a list of country or area codes that are used for statistical purposes.
-
-The M49 standard, also known as the "UN M49," assigns numeric codes to countries, areas, and regions for statistical analysis and comparison. 
-
-These codes are widely used in international data exchange, statistical reporting, and analysis. The M49 classification includes:
+The HCV-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **[M49 standard](https://unstats.un.org/unsd/methodology/m49/)** also known as the "UN M49," assigns numeric codes to countries, areas, and regions for statistical analysis and comparison. These codes are widely used in international data exchange, statistical reporting, and analysis. The M49 classification includes:
 
 -   **Country codes**: Numeric codes assigned to individual countries.
 -   **Area codes**: Codes assigned to regions or areas that may encompass multiple countries.
