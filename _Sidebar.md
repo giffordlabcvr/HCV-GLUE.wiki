@@ -8,7 +8,7 @@
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Core-Schema)**
-2. **[[Interacting with Projects]]**
+2. **[[Command Layer]]**
 3. **[[Schema Extensions]]**
 4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree)**
 5. **[[Variations]]**
@@ -21,8 +21,12 @@
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
 5. **[[Phylogenetic Trees]]**
-6. **[[Genotyping Tools]]**
-7. **[[Deep Sequencing Data Analysis]]**
+
+## Usage
+
+1. **[[Interacting with Projects]]**
+2. **[[Genotyping Tools]]**
+3. **[[Deep Sequencing Data Analysis]]**
 
 ## Web Implementation
 
