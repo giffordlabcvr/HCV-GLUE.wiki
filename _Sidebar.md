@@ -28,6 +28,6 @@
 2. **[[Genotyping Tools]]**
 3. **[[Deep Sequencing Data Analysis]]**
 
-## Web Implementation
+## Web UI
 
 1. **[About the Web Version](https://github.com/giffordlabcvr/HCV-GLUE/wiki/HCV%E2%80%90GLUE-Web-Resource)**
