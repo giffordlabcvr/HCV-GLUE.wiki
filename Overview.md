@@ -8,4 +8,6 @@ The data items included in the core project are:
 
 3. A **hierarchically arranged set of multiple sequence alignments** representing sequence homology among HCV reference sequences. 
 
+4. A **reference phylogeny**
+
 * * * * *
