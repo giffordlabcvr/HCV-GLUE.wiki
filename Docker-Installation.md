@@ -36,11 +36,18 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 
 ### 3\. Install the HCV-GLUE Project
 
-Install the pre-built HCV-GLUE dataset into the `gluetools-mysql` container:
+Now install the pre-built HCV-GLUE dataset into the `gluetools-mysql` container. 
 
+To install the minimal database:
 
 ```
 docker exec gluetools-mysql installGlueProject.sh hcv_glue
+```
+
+To install the database with all NCBI sequences included:
+
+```
+docker exec gluetools-mysql installGlueProject.sh ncbi_hcv_glue
 ```
 
 ### 4\. Start a GLUE Shell Session
