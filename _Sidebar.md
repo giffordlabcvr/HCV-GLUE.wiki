@@ -3,7 +3,8 @@
 1. **[Home](https://github.com/giffordlabcvr/HCV-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
-4. **[Installation](http://hcv-glue.cvr.gla.ac.uk/#/aboutGlueProject)**
+4. **[[Docker Installation]]**
+4. **[[Docker Installation]]**
 
 ## GLUE Concepts
 
