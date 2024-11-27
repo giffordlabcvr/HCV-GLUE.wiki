@@ -4,7 +4,7 @@
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Docker Installation]]**
-4. **[[Docker Installation]]**
+4. **[[Native Installation]]**
 
 ## GLUE Concepts
 
