@@ -163,7 +163,9 @@ GLUE> module phdrSamReporter amino-acid -i ngsData.bam -r REF_MASTER_NC_004102 -
 Rows 1 to 19 of 753 [F:first, L:last, P:prev, N:next, Q:quit]
 ```
 
-### Example use: Combined genotyping and drug resistance analysis reports
+* * * * *
+
+## Example use: Combined genotyping and drug resistance analysis reports
 
 Offline HCV-GLUE contains modules which run combined genotyping and drug resistance analysis procedures, and generate detailed reports.
 
