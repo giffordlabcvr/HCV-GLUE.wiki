@@ -6,15 +6,14 @@
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Docker Installation]]**
-4. **[[Native Installation]]**
+5. **[[Native Installation]]**
 
 ## HCV Core Project
 
-1. **[[Overview]]**
-2. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
-3. **[[Core Project Data]]**
-4. **[[Genotyping Tools]]**
-5. **[[Deep Sequencing Data Analysis]]**
+1. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
+2. **[[Core Project Data]]**
+3. **[[Genotyping Tools]]**
+4. **[[Deep Sequencing Data Analysis]]**
 
 ## Web UI
 
