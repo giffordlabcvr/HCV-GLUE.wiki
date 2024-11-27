@@ -12,9 +12,7 @@
 
 1. **[[Overview]]**
 2. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
-3. **[[Project Data]]**
-4. **[[Sequence Data]]**
-5. **[[Phylogenetic Trees]]**
+3. **[[Core Project Data]]**
 
 ## Usage
 
