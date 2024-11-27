@@ -13,12 +13,8 @@
 1. **[[Overview]]**
 2. **[Database Schema](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Database-Schema-Extensions)**
 3. **[[Core Project Data]]**
-
-## Usage
-
-1. **[[Interacting with Projects]]**
-2. **[[Genotyping Tools]]**
-3. **[[Deep Sequencing Data Analysis]]**
+4. **[[Genotyping Tools]]**
+5. **[[Deep Sequencing Data Analysis]]**
 
 ## Web UI
 
