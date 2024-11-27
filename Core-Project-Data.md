@@ -1,3 +1,19 @@
+## Core Project
+
+The HCV-GLUE **core project** provides a minimal set of essential data components for performing comparative genomic analysis of parvoviruses.
+
+The data items included in the core project are:
+
+1. A set of HCV **[genome feature definitions](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Genome-features)** covering all genera.
+
+2. An annotated **[reference genome sequence for each HCV genotype and subtype](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Sequence-Data)** (i.e. one species per genus).
+
+3. A **hierarchically arranged set of multiple sequence alignments** representing sequence homology among HCV reference sequences. 
+
+4. A **reference phylogeny**
+
+* * * * *
+
 ## Genome Features
 
 HCV has a monopartite genome ~10 kilobases (Kb) in length that encodes a large polyprotein that are co- and post-translationally cleaved to generate mature virus proteins. The structural proteins of the virion - capsid (C), premembrane (prM) and envelope (E) - are encoded toward the 5’ end of the genome, while genes encoding non-structural (NS) proteins are located further downstream.
