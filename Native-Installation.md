@@ -13,9 +13,13 @@ A certain level of Unix command-line computing experience is required to install
 
 Please contact [Josh Singer](mailto:josh.singer@glasgow.ac.uk) or post a question on the [GLUE support forum](https://groups.google.com/forum/#!forum/glue-support) with any questions or queries about offline HCV-GLUE
 
+* * * * *
+
 ## Install the GLUE engine
 
 Please follow the [GLUE installation instructions](http://glue-tools.cvr.gla.ac.uk/#/installation). We would strongly recommend a Docker-based installation of GLUE.
+
+* * * * *
 
 ## Download and install the HCV-GLUE project build
 
@@ -40,6 +44,8 @@ Note: This step will erase anything that was previously in your database.
     $ gunzip -c ncbi_hcv_glue.sql.gz | /usr/local/mysql/bin/mysql --user=gluetools --password=glue12345 GLUE_TOOLS
 
     ```
+
+* * * * *
 
 ## Check the project build is working
 
@@ -118,6 +124,8 @@ Note: This step will erase anything that was previously in your database.
     Rows 1 to 19 of 448 [F:first, L:last, P:prev, N:next, Q:quit]
 
     ```
+
+* * * * *
 
 ## Example use: Basic analysis of deep sequencing data
 
