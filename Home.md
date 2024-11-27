@@ -35,8 +35,8 @@
 
 To begin using HCV-GLUE for comparative genomic analysis, follow these steps:
 
-1. **Install GLUE**: First, [install the GLUE software framework](glue-tools.cvr.gla.ac.uk/#/installation), which forms the foundation of HCV-GLUE. You can either opt for a [native installation](http://hcv-glue.cvr.gla.ac.uk/#/aboutGlueProject#downloadInstallBuild) or use [Docker](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Docker-Installation), depending on your preferences and system setup.
-2. **Install the HCV-Project**: Once GLUE is installed, HCV-GLUE can be [installed](http://hcv-glue.cvr.gla.ac.uk/#/aboutGlueProject) as a prebuilt database, or constructed from scratch via a local project build process. The prebuilt database allows for quick setup, while the local build process allows for more customization.
+1. **Install GLUE**: First, [install the GLUE software framework](glue-tools.cvr.gla.ac.uk/#/installation), which forms the foundation of HCV-GLUE. You can either opt for a [native installation](https://github.com/giffordlabcvr/gluetools/wiki/Native-Installation) or use [Docker](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Docker-Installation), depending on your preferences and system setup.
+2. **Install the HCV-Project**: Once GLUE is installed, HCV-GLUE can be installed as a prebuilt database, or constructed from scratch via a local project build process. The prebuilt database allows for quick setup, while the local build process allows for more customization.
 
 
 * * * * *
