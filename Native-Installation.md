@@ -127,7 +127,7 @@ Note: This step will erase anything that was previously in your database.
 
 * * * * *
 
-## Example use: Basic analysis of deep sequencing data
+## Example use: Basic Analysis of Deep Sequencing Data
 
 Offline HCV-GLUE can be used for minority variant analysis of deep sequencing data in the form of SAM/BAM files We presume here that a suitable sequence assembly method has been used to generate the SAM/BAM file from the raw sequencing data.
 
