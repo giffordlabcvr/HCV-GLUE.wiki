@@ -13,15 +13,15 @@ A certain level of Unix command-line computing experience is required to install
 
 Please contact [Josh Singer](mailto:josh.singer@glasgow.ac.uk) or post a question on the [GLUE support forum](https://groups.google.com/forum/#!forum/glue-support) with any questions or queries about offline HCV-GLUE
 
-### Install the GLUE engine
+## Install the GLUE engine
 
 Please follow the [GLUE installation instructions](http://glue-tools.cvr.gla.ac.uk/#/installation). We would strongly recommend a Docker-based installation of GLUE.
 
-### Download and install the HCV-GLUE project build
+## Download and install the HCV-GLUE project build
 
 Note: This step will erase anything that was previously in your database.
 
-##### **Docker-based GLUE**
+### **Docker-based GLUE**
 
 1.  Make sure the `gluetools-mysql` container is running.
 2.  The following UNIX command will install the HCV-GLUE project build.
@@ -31,7 +31,7 @@ Note: This step will erase anything that was previously in your database.
 
     ```
 
-##### **Native GLUE**
+### **Native GLUE**
 
 1.  Download [ncbi_hcv_glue.sql.gz](https://hcv-glue.cvr.gla.ac.uk/hcv_glue_dbs/ncbi_hcv_glue.sql.gz)
 2.  Load the build into your MySQL databse using a Unix command line, adjusting the details according to your system:
@@ -41,19 +41,19 @@ Note: This step will erase anything that was previously in your database.
 
     ```
 
-### Check the project build is working
+## Check the project build is working
 
 1.  Download the files resistanceGeno1.fasta and [ngsData.bam](https://hcv-glue.cvr.gla.ac.uk/exampleSequences/ngsData.bam) to a local directory, e.g. `/home/fred/glue_data`
 2.  Start the GLUE command line, ensuring that your local directory is accessible to GLUE:
 
-    ##### **Docker-based GLUE**
+    ### **Docker-based GLUE**
 
     ```
     $ docker run --rm -it --name gluetools -v /home/fred/glue_data:/home/fred/glue_data -w /home/fred/glue_data --link gluetools-mysql cvrbioinformatics/gluetools:latest
 
     ```
 
-    ##### **Native GLUE**
+    ### **Native GLUE**
 
     ```
     $ cd /home/fred/glue_data
@@ -119,7 +119,7 @@ Note: This step will erase anything that was previously in your database.
 
     ```
 
-### Example use: Basic analysis of deep sequencing data
+## Example use: Basic analysis of deep sequencing data
 
 Offline HCV-GLUE can be used for minority variant analysis of deep sequencing data in the form of SAM/BAM files We presume here that a suitable sequence assembly method has been used to generate the SAM/BAM file from the raw sequencing data.
 
@@ -177,3 +177,4 @@ GLUE> module phdrReportingController invoke-function reportBamAsHtml ngsData.bam
 
 HCV-GLUE can also generate files containing genotyping and drug resistance reporting data in a machine-readable format (XML or JSON). These could be used e.g. for integration into a bioinformatics pipeline. Contact the team if this is of interest.
 
+* * * * *
