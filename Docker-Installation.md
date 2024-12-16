@@ -90,8 +90,6 @@ GLUE> list project
 Projects found: 1
 ```
 
-This User Guide contains detailed instructions on how to interact with the hcv project. See [here](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Usage-Overview) for an overview.
-
 <br>
 
 * * * * *
