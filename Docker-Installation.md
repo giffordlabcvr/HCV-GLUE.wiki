@@ -82,11 +82,11 @@ You should see the hcv project when you tell the console to list projects as fol
 
 ```
 GLUE> list project
-+======+===============================================+
-| name |                  description                  |
-+======+===============================================+
-| hcv | Core GLUE project for the rabies virus (HCV) |
-+======+===============================================+
++======+==================================================+
+| name |                  description                     |
++======+==================================================+
+| hcv | Core GLUE project for hepatitis C virus (HCV)     |
++======+==================================================+
 Projects found: 1
 ```
 
